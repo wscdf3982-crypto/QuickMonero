@@ -1,4 +1,4 @@
-<p align="center">
+Документация проекта QuickMonero.<p align="center">
   <img src="assets/img/quickmonero-qm.png" width="180" alt="QuickMonero">
 </p>
 
